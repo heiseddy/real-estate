@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact form</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css')}}">
+</head>
+<body>
+    <h1>Contact form</h1>
+    <form action="{{ url_for('views.submit') }}" method="post">
+        <input type="text" name="first" placeholder="First Name">
+    <input type="text" name="last" placeholder="Last Name">
+    <input type="email" name="email" placeholder="Email Address">
+    <textarea rows="S" cols="60" name="message" placeholder="Enter text"></textarea>
+    <button type="submit">Send message</button>
+    </form>
+    
+</body>
+</html>
